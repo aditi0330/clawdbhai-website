@@ -2,8 +2,7 @@ import { motion } from "framer-motion";
 import { SubscribeForm } from "@/components/SubscribeForm";
 import { AsciiBackground } from "@/components/AsciiCloud";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import logoImg from "@assets/logo.gif";
-import { Check, X, Terminal, ExternalLink, Info } from "lucide-react";
+import { Check, X } from "lucide-react";
 
 export default function Home() {
   return (
@@ -13,7 +12,7 @@ export default function Home() {
       {/* HEADER */}
       <header className="w-full py-6 sm:py-8 px-4 sm:px-6 border-b border-border/40 sticky top-0 bg-white/80 backdrop-blur-md z-50">
         <div className="max-w-4xl mx-auto flex justify-center">
-          <img src={logoImg} alt="AI with Remy" className="h-8 sm:h-10 object-contain" />
+          <span className="font-mono font-bold text-xl sm:text-2xl tracking-wider text-indigo-500">CLAWDBHAI</span>
         </div>
       </header>
 
@@ -25,13 +24,13 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
           >
-            <div className="inline-flex items-center gap-2 mb-8 px-3 py-1 bg-green-50 border border-green-100 rounded-full">
+            <div className="inline-flex items-center gap-2 mb-8 px-3 py-1 bg-indigo-50 border border-indigo-100 rounded-full">
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-indigo-500"></span>
               </span>
-              <span className="text-[10px] sm:text-xs font-mono font-medium text-green-700 tracking-wider">
-                ACTIVELY PUBLISHING EVERY THURSDAY
+              <span className="text-[10px] sm:text-xs font-mono font-medium text-indigo-700 tracking-wider">
+                CLAWDBHAI
               </span>
             </div>
 
@@ -66,7 +65,7 @@ export default function Home() {
             </div>
             <img 
               src="https://embed-ssl.wistia.com/deliveries/9ef47aff224ed235044e0892ffc3447aab2809ca.webp?image_crop_resized=3840x2160"
-              alt="Introduction to AI with Remy"
+              alt="Introduction to clawdbhai"
               className="w-full h-full object-cover"
             />
           </div>
@@ -103,7 +102,7 @@ export default function Home() {
             <div className="bg-white p-6 sm:p-8 rounded-xl border border-slate-200 shadow-sm relative overflow-hidden">
               <div className="absolute top-0 left-0 w-1 h-full bg-green-500"></div>
               <h3 className="font-bold text-xl mb-6 flex items-center gap-2 text-slate-900">
-                AI with Remy
+                clawdbhai
               </h3>
               <ul className="space-y-4">
                 {[
@@ -144,7 +143,7 @@ export default function Home() {
             <div className="p-6 sm:p-10 space-y-6 scanlines">
               <div className="border-b border-slate-800 pb-4 mb-6 text-xs text-slate-400 grid gap-2">
                 <div className="grid grid-cols-[60px_1fr]">
-                  <span>FROM:</span> <span className="text-green-400">Remy</span>
+                  <span>FROM:</span> <span className="text-green-400">clawdbhai</span>
                 </div>
                 <div className="grid grid-cols-[60px_1fr]">
                   <span>TO:</span> <span className="text-slate-300">Future Builder</span>
@@ -177,7 +176,7 @@ export default function Home() {
               </p>
               
               <div className="pt-4 flex items-center gap-2">
-                <span>- Remy</span>
+                <span>- clawdbhai</span>
                 <span className="w-2 h-4 bg-green-500 animate-pulse block"></span>
               </div>
             </div>
@@ -255,8 +254,8 @@ export default function Home() {
       {/* FOOTER */}
       <footer className="py-12 border-t border-slate-100 px-6">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
-          <div className="flex items-center gap-2 opacity-50 grayscale hover:grayscale-0 transition-all">
-             <img src={logoImg} alt="AI with Remy" className="h-6" />
+          <div className="flex items-center gap-2 opacity-50 hover:opacity-100 transition-all">
+             <span className="font-mono font-bold text-sm tracking-wider text-indigo-500">CLAWDBHAI</span>
           </div>
           
           <div className="flex gap-6 text-sm text-slate-500 font-mono">
@@ -266,7 +265,7 @@ export default function Home() {
           </div>
           
           <div className="text-xs text-slate-400">
-            © {new Date().getFullYear()} AI with Remy. All rights reserved.
+            © {new Date().getFullYear()} clawdbhai. All rights reserved.
           </div>
         </div>
       </footer>
