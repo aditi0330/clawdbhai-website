@@ -236,3 +236,27 @@
 [data-state="open"] > .faq-indicator-minus {
   display: inline;
 }
+
+.neon-glow {
+  color: #c4b5fd;
+  animation: neon-pulse 2s ease-in-out infinite;
+}
+
+@keyframes neon-pulse {
+  0%, 100% {
+    color: #c4b5fd;
+    text-shadow:
+      0 0 4px rgba(167, 139, 250, 0.4),
+      0 0 8px rgba(167, 139, 250, 0.2),
+      0 0 16px rgba(124, 58, 237, 0.1);
+  }
+  50% {
+    color: #a78bfa;
+    text-shadow:
+      0 0 7px #a78bfa,
+      0 0 14px #a78bfa,
+      0 0 28px #7c3aed,
+      0 0 42px #7c3aed,
+      0 0 56px #6d28d9;
+  }
+}
