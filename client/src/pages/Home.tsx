@@ -82,15 +82,17 @@ export default function Home() {
         </div>
       </section>
       {/* COMPARISON SECTION */}
-      <section className="bg-slate-50 py-20 px-4 sm:px-6 border-y border-slate-200">
+      <section className="bg-white py-20 px-4 sm:px-6">
         <div className="max-w-5xl mx-auto">
-          <div className="font-mono text-xs text-slate-400 mb-3 tracking-[0.2em]">[02] // COMPARISON</div>
-          <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-black mb-10">Most AI newsletters are sh*t</h2>
+          <div className="font-mono text-xs text-slate-400 mb-3 tracking-[0.2em] text-center">[02] // COMPARISON</div>
+          <h2 className="font-pixel text-2xl sm:text-3xl md:text-4xl tracking-tight text-black mb-12 text-center">Most AI newsletters are sh*t</h2>
 
-          <div className="grid md:grid-cols-2 gap-8 sm:gap-12">
-            {/* AI Slop */}
-            <div>
-              <h3 className="font-mono text-sm font-bold mb-6 text-slate-400 tracking-wider uppercase">AI Slop</h3>
+          <div className="grid md:grid-cols-2 gap-6 sm:gap-8 max-w-3xl mx-auto">
+            {/* AI Slop card */}
+            <div className="border border-slate-200 rounded-md p-6">
+              <div className="inline-flex items-center px-3 py-1 border border-slate-200 rounded-full mb-6">
+                <span className="font-pixel text-xs tracking-widest text-slate-400">AI SLOP</span>
+              </div>
               <ul className="space-y-4">
                 {[
                   "Written by content farms, not builders",
@@ -107,19 +109,21 @@ export default function Home() {
               </ul>
             </div>
 
-            {/* clawdbhai */}
-            <div>
-              <h3 className="font-mono text-sm font-bold mb-6 text-green-600 tracking-wider uppercase">clawdbhai</h3>
+            {/* clawdbhai card */}
+            <div className="border border-slate-200 rounded-md p-6">
+              <div className="inline-flex items-center px-3 py-1 border border-indigo-300 rounded-full mb-6">
+                <span className="font-pixel text-xs tracking-widest text-indigo-500">AI WITH CLAWDBHAI</span>
+              </div>
               <ul className="space-y-4">
                 {[
                   "Written by someone who actually builds with AI",
                   "Workflows you can use this week",
-                  "Tools worth your time \u2014 vetted, not just trending",
+                  "Tools worth your time\u2014vetted, not just trending",
                   "Strategies for solopreneurs, not enterprises",
                   "One email, every Thursday, no filler"
                 ].map((item, i) => (
-                  <li key={i} className="flex gap-3 text-slate-900 text-sm">
-                    <Check className="w-4 h-4 text-green-500 shrink-0 mt-0.5" />
+                  <li key={i} className="flex gap-3 text-slate-700 text-sm">
+                    <Check className="w-4 h-4 text-indigo-500 shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </li>
                 ))}
