@@ -6,13 +6,13 @@ import { Check, X } from "lucide-react";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-white text-foreground">
+    <div className="min-h-screen bg-white text-foreground font-sans">
       <AsciiBackground />
 
       {/* HEADER - no border, just clean */}
       <header className="w-full py-6 sm:py-8 px-4 sm:px-6 sticky top-0 bg-white/80 backdrop-blur-md z-50">
         <div className="max-w-4xl mx-auto flex justify-center">
-          <span className="text-2xl sm:text-3xl tracking-wider text-indigo-500">CLAWDBHAI</span>
+          <span className="font-pixel text-2xl sm:text-3xl tracking-wider text-indigo-500">CLAWDBHAI</span>
         </div>
       </header>
 
@@ -26,16 +26,16 @@ export default function Home() {
           >
             {/* Badge pill */}
             <div className="inline-flex items-center mb-8 px-4 py-1.5 border border-indigo-300 rounded-full">
-              <span className="text-sm sm:text-base tracking-widest text-indigo-500">CLAWDBHAI</span>
+              <span className="font-pixel text-sm sm:text-base tracking-widest text-indigo-500">CLAWDBHAI</span>
             </div>
 
-            <h1 className="text-[40px] sm:text-[52px] md:text-[64px] tracking-tight text-black mb-6 leading-[1.08]">
+            <h1 className="font-pixel text-[40px] sm:text-[52px] md:text-[64px] tracking-tight text-black mb-6 leading-[1.08]">
               The practical AI newsletter
               <br />
               for solopreneurs &amp; builders
             </h1>
 
-            <p className="text-base sm:text-lg text-gray-500 mb-10 max-w-xl mx-auto leading-relaxed">
+            <p className="text-base sm:text-lg text-gray-500 mb-10 max-w-xl mx-auto leading-relaxed" style={{ fontFamily: "'Inter', sans-serif", fontWeight: 400 }}>
               Weekly workflows, playbooks, and tools that help you build
               faster, stay lean, and turn AI into real business leverage.
             </p>
@@ -49,7 +49,7 @@ export default function Home() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
               </span>
-              <span className="text-[11px] text-gray-500 tracking-[0.2em] uppercase">
+              <span className="text-[11px] text-gray-500 tracking-[0.2em] uppercase" style={{ fontFamily: "'Space Mono', monospace" }}>
                 Actively publishing every Thursday
               </span>
             </div>
@@ -84,7 +84,7 @@ export default function Home() {
       {/* COMPARISON SECTION */}
       <section className="bg-slate-50 py-20 px-4 sm:px-6 border-y border-slate-200">
         <div className="max-w-5xl mx-auto">
-          <div className="text-xs text-slate-400 mb-3 tracking-[0.2em]">[02] // COMPARISON</div>
+          <div className="font-mono text-xs text-slate-400 mb-3 tracking-[0.2em]">[02] // COMPARISON</div>
           <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-black mb-10">Most AI newsletters are sh*t</h2>
 
           <div className="grid md:grid-cols-2 gap-8 sm:gap-12">
@@ -239,7 +239,7 @@ export default function Home() {
       {/* FOOTER */}
       <footer className="py-12 border-t border-slate-100 px-6">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
-          <span className="text-lg tracking-wider text-indigo-500 opacity-60">CLAWDBHAI</span>
+          <span className="font-pixel text-lg tracking-wider text-indigo-500 opacity-60">CLAWDBHAI</span>
 
           <div className="flex gap-6 text-xs text-slate-400 font-mono tracking-wider uppercase">
             <a href="#" className="hover:text-black transition-colors" data-testid="link-twitter">Twitter</a>
