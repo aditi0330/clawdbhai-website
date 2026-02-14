@@ -187,7 +187,7 @@ export default function Home() {
       <section className="bg-white py-20 px-4 sm:px-6 border-t border-slate-100">
         <div className="max-w-3xl mx-auto text-center">
           <div className="font-mono text-xs text-slate-400 mb-3 tracking-[0.2em]">[04] // BENEFITS</div>
-          <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-black mb-12">Designed to earn its place in your inbox</h2>
+          <h2 className="font-pixel text-3xl sm:text-4xl text-black mb-12">Designed to earn its place in your inbox</h2>
 
           <div className="grid sm:grid-cols-2 gap-5 font-mono">
             {[
