@@ -67,10 +67,10 @@ export default function Home() {
               playsInline
               preload="metadata"
               data-testid="video-reel-player"
-              ref={(el) => { if (el) { el.currentTime = 44.78; } }}
+              ref={(el) => { if (el && !el.dataset.initialized) { el.currentTime = 44.78; el.dataset.initialized = 'true'; } }}
               onClick={(e) => {
                 const v = e.currentTarget;
-                if (v.paused) { v.play(); v.setAttribute('controls', ''); }
+                if (v.paused) { v.currentTime = 0; v.play().catch(() => {}); v.setAttribute('controls', ''); }
               }}
             >
               <source src="/videos/reel.mp4" type="video/mp4" />
@@ -86,7 +86,7 @@ export default function Home() {
                 onClick={(e) => {
                   e.stopPropagation();
                   const video = (e.currentTarget.closest('.group') as HTMLElement)?.querySelector('video');
-                  if (video) { video.play(); video.setAttribute('controls', ''); (e.currentTarget.closest('[data-testid="video-play-overlay"]') as HTMLElement).style.display = 'none'; }
+                  if (video) { video.currentTime = 0; video.play().catch(() => {}); video.setAttribute('controls', ''); (e.currentTarget.closest('[data-testid="video-play-overlay"]') as HTMLElement).style.display = 'none'; }
                 }}
               >
                 <div className="w-0 h-0 border-t-[10px] border-t-transparent border-l-[18px] border-l-white border-b-[10px] border-b-transparent ml-1"></div>
