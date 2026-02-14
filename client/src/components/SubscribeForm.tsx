@@ -1,8 +1,7 @@
 import { useState } from "react";
 import { useCreateSubscriber } from "@/hooks/use-subscribers";
-import { Loader2, ArrowRight } from "lucide-react";
+import { Loader2 } from "lucide-react";
 import { insertSubscriberSchema } from "@shared/schema";
-import { z } from "zod";
 
 interface SubscribeFormProps {
   className?: string;
@@ -11,8 +10,8 @@ interface SubscribeFormProps {
   variant?: "minimal" | "card";
 }
 
-export function SubscribeForm({ 
-  className = "", 
+export function SubscribeForm({
+  className = "",
   buttonText = "JOIN FREE",
   placeholder = "Enter your email",
   variant = "minimal"
@@ -25,7 +24,6 @@ export function SubscribeForm({
     e.preventDefault();
     setValidationError(null);
 
-    // Client-side validation using the shared schema
     const result = insertSubscriberSchema.pick({ email: true }).safeParse({ email });
 
     if (!result.success) {
@@ -39,56 +37,40 @@ export function SubscribeForm({
   };
 
   return (
-    <form onSubmit={handleSubmit} className={`relative group ${className}`}>
-      <div className={`flex flex-col sm:flex-row gap-2 ${variant === 'card' ? 'p-1' : ''}`}>
+    <form onSubmit={handleSubmit} className={`relative ${className}`}>
+      <div className="flex flex-col sm:flex-row gap-0">
         <div className="relative flex-grow">
           <input
             type="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder={placeholder}
-            className={`
-              w-full px-4 py-3 sm:py-4 outline-none transition-all duration-200
-              bg-white text-black placeholder:text-gray-400
-              border border-gray-200 focus:border-green-500 focus:ring-1 focus:ring-green-500
-              ${variant === 'card' ? 'rounded-md shadow-sm' : 'rounded-none shadow-sm'}
-              font-mono text-sm sm:text-base
-            `}
+            data-testid="input-email"
+            className="w-full px-4 py-3 outline-none transition-all duration-200 bg-white text-black placeholder:text-gray-400 border border-gray-300 text-sm"
+            style={{ fontFamily: "'Inter', sans-serif", borderRight: 'none' }}
             disabled={isPending}
           />
           {validationError && (
-            <span className="absolute -bottom-6 left-0 text-xs text-red-500 font-mono animate-in fade-in slide-in-from-top-1">
+            <span className="absolute -bottom-5 left-0 text-xs text-red-500" style={{ fontFamily: "'Inter', sans-serif" }}>
               {validationError}
             </span>
           )}
         </div>
-        
+
         <button
           type="submit"
           disabled={isPending}
-          className={`
-            px-6 py-3 sm:py-4 font-bold tracking-tight
-            flex items-center justify-center gap-2
-            transition-all duration-200
-            ${isPending ? 'opacity-80 cursor-wait' : 'hover:-translate-y-0.5 hover:shadow-lg'}
-            ${variant === 'card' 
-              ? 'bg-black text-white rounded-md hover:bg-gray-900 border border-transparent' 
-              : 'bg-white text-black border border-gray-200 hover:border-green-500 hover:text-green-600 shadow-sm rounded-none'}
-          `}
+          data-testid="button-subscribe"
+          className="px-6 py-3 font-bold tracking-[0.15em] flex items-center justify-center gap-2 transition-all duration-200 bg-white text-black border border-gray-300 text-xs uppercase whitespace-nowrap"
+          style={{ fontFamily: "'Space Mono', monospace", boxShadow: 'inset -2px -2px 0px 0px rgb(227,227,227)' }}
         >
           {isPending ? (
             <Loader2 className="w-4 h-4 animate-spin" />
           ) : (
-            <>
-              {buttonText}
-              {variant === 'card' && <ArrowRight className="w-4 h-4" />}
-            </>
+            buttonText
           )}
         </button>
       </div>
-      <p className="mt-6 text-xs text-gray-400 font-mono text-center sm:text-left">
-        No spam. Unsubscribe anytime.
-      </p>
     </form>
   );
 }
