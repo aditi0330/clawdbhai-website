@@ -1,3 +1,5 @@
+import { useEffect, useState } from "react";
+
 const artStyle: React.CSSProperties = {
   fontFamily: "'Space Mono', 'Courier New', Courier, monospace",
   fontSize: '13px',
@@ -63,6 +65,49 @@ const plane = `                                          _
                                       -==/ /
                                         &#39;-&#39;`;
 
+function FlyingPlane() {
+  const [position, setPosition] = useState(-500);
+
+  useEffect(() => {
+    let animationFrame: number;
+    let start: number | null = null;
+    const duration = 20000;
+    const startX = -500;
+
+    const animate = (timestamp: number) => {
+      if (!start) start = timestamp;
+      const elapsed = (timestamp - start) % duration;
+      const progress = elapsed / duration;
+
+      const screenWidth = window.innerWidth + 600;
+      const x = startX + progress * screenWidth;
+      const y = Math.sin(progress * Math.PI * 2) * 15;
+
+      setPosition(x);
+
+      animationFrame = requestAnimationFrame(animate);
+    };
+
+    animationFrame = requestAnimationFrame(animate);
+    return () => cancelAnimationFrame(animationFrame);
+  }, []);
+
+  return (
+    <div
+      className="hidden lg:block"
+      style={{
+        ...artStyle,
+        top: 520,
+        left: 0,
+        fontSize: '11px',
+        transform: `translateX(${position}px) translateY(${Math.sin(position / 200) * 8}px)`,
+        willChange: 'transform',
+      }}
+      dangerouslySetInnerHTML={{ __html: plane }}
+    />
+  );
+}
+
 export function AsciiBackground() {
   return (
     <div className="absolute inset-0 overflow-hidden pointer-events-none" style={{ zIndex: 1 }}>
@@ -87,8 +132,8 @@ export function AsciiBackground() {
       {/* Bottom-right cloud */}
       <Art html={cloud1} className="hidden lg:block" style={{ top: 540, right: 30 }} />
 
-      {/* Airplane with banner - bottom left */}
-      <Art html={plane} className="hidden lg:block" style={{ top: 560, left: 20, fontSize: '11px' }} />
+      {/* Airplane flying across screen */}
+      <FlyingPlane />
     </div>
   );
 }
