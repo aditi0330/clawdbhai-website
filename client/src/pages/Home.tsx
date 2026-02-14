@@ -35,7 +35,7 @@ export default function Home() {
               for solopreneurs &amp; builders
             </h1>
 
-            <p className="text-base sm:text-lg text-gray-500 mb-10 max-w-xl mx-auto leading-relaxed" style={{ fontFamily: "'Inter', sans-serif", fontWeight: 400 }}>
+            <p className="font-mono text-base sm:text-lg text-gray-500 mb-10 max-w-xl mx-auto leading-relaxed">
               Weekly workflows, playbooks, and tools that help you build
               faster, stay lean, and turn AI into real business leverage.
             </p>
