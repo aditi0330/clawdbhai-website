@@ -3,7 +3,6 @@ import { SubscribeForm } from "@/components/SubscribeForm";
 import { AsciiBackground } from "@/components/AsciiCloud";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Check, X } from "lucide-react";
-import reelVideo from "@assets/copy_A56925A0-C745-4231-A994-C2A61623329A_1771049919124.MOV";
 
 export default function Home() {
   return (
@@ -74,7 +73,7 @@ export default function Home() {
                 if (v.paused) { v.play(); v.setAttribute('controls', ''); }
               }}
             >
-              <source src={reelVideo} type="video/mp4" />
+              <source src="/videos/reel.mp4" type="video/mp4" />
               Your browser does not support the video tag.
             </video>
             <div
