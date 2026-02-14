@@ -229,3 +229,10 @@
     inset: -1px;
   }
 }
+
+[data-state="open"] > .faq-indicator-plus {
+  display: none;
+}
+[data-state="open"] > .faq-indicator-minus {
+  display: inline;
+}

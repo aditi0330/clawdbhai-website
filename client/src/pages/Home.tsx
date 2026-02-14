@@ -225,9 +225,9 @@ export default function Home() {
         </div>
       </section>
       {/* FAQ */}
-      <section className="py-24 px-4 sm:px-6 max-w-2xl mx-auto">
+      <section className="py-24 px-4 sm:px-6 max-w-3xl mx-auto text-center">
         <div className="font-mono text-xs text-slate-400 mb-3 tracking-[0.2em]">[06] // FAQ</div>
-        <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-black mb-8">Frequently asked questions</h2>
+        <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-black mb-10">Frequently asked questions</h2>
 
         <Accordion type="single" collapsible className="w-full space-y-3">
           {[
@@ -236,11 +236,11 @@ export default function Home() {
             { q: "Do I need to be technical to use these workflows?", a: "Not at all. I write for tech-curious non-technical people. If you can use ChatGPT and Notion, you can implement everything I share. No coding required \u2014 ever." },
             { q: "Can I unsubscribe anytime?", a: "Absolutely. One click at the bottom of any email and you're out. No hard feelings, no guilt trips, no \"are you sure?\" popups. Your inbox, your rules." }
           ].map((item, i) => (
-            <AccordionItem key={i} value={`item-${i}`} className="border border-slate-200 rounded-md px-4 data-[state=open]:bg-slate-50 transition-colors">
+            <AccordionItem key={i} value={`item-${i}`} className="border border-slate-200 rounded-md px-6 transition-colors text-left">
               <AccordionTrigger className="hover:no-underline py-4 font-medium text-left text-sm" data-testid={`button-faq-${i}`}>
                 {item.q}
               </AccordionTrigger>
-              <AccordionContent className="text-slate-500 pb-4 leading-relaxed text-sm">
+              <AccordionContent className="text-slate-500 pb-4 leading-relaxed text-sm text-left">
                 {item.a}
               </AccordionContent>
             </AccordionItem>
