@@ -1,59 +1,68 @@
 export function AsciiBackground() {
   return (
     <div className="absolute inset-0 overflow-hidden pointer-events-none" style={{ zIndex: 1 }}>
-      {/* Top-left dotted clouds - cluster of curly brace clouds */}
-      <pre className="absolute top-4 left-4 font-mono text-[10px] leading-[1.3] text-gray-400/60 hidden lg:block whitespace-pre select-none">
+
+      {/* Top-left cloud cluster 1 */}
+      <pre className="absolute top-[20px] left-[40px] hidden lg:block whitespace-pre select-none" style={{ fontFamily: "'Space Mono', 'Courier New', monospace", fontSize: '11px', lineHeight: '1.1', color: 'rgba(180,180,180,0.7)' }}>
 {`  {.   .}.
- {.  {  .}.}. 
+ {.  {  .}.}.
 {.  .{  .}.}.`}
       </pre>
 
-      <pre className="absolute top-[120px] left-[60px] font-mono text-[10px] leading-[1.3] text-gray-400/60 hidden lg:block whitespace-pre select-none">
+      {/* Top-left cloud cluster 2 - slightly lower and right */}
+      <pre className="absolute top-[100px] left-[80px] hidden lg:block whitespace-pre select-none" style={{ fontFamily: "'Space Mono', 'Courier New', monospace", fontSize: '11px', lineHeight: '1.1', color: 'rgba(180,180,180,0.7)' }}>
 {`     {.   .}.
    {.  {  .}.}.
   {. . {  .}.}.`}
       </pre>
 
-      {/* Mid-left cloud */}
-      <pre className="absolute top-[280px] left-[40px] font-mono text-[10px] leading-[1.3] text-gray-400/60 hidden lg:block whitespace-pre select-none">
+      {/* Mid-left cloud cluster */}
+      <pre className="absolute top-[320px] left-[50px] hidden lg:block whitespace-pre select-none" style={{ fontFamily: "'Space Mono', 'Courier New', monospace", fontSize: '11px', lineHeight: '1.1', color: 'rgba(180,180,180,0.7)' }}>
+{`   {.   .}.
+  {.  {  .}.}.
+ {. . {  .}.}.`}
+      </pre>
+
+      {/* Lower-left cloud - small */}
+      <pre className="absolute top-[400px] left-[70px] hidden lg:block whitespace-pre select-none" style={{ fontFamily: "'Space Mono', 'Courier New', monospace", fontSize: '11px', lineHeight: '1.1', color: 'rgba(180,180,180,0.7)' }}>
 {`  {.   .}.
- {.  {  .}.}. 
-{.  .{  .}.}.`}
+ {.  {  .}.}.`}
       </pre>
 
-      {/* Top-right sun with dotted rays */}
-      <pre className="absolute top-3 right-[30px] font-mono text-[10px] leading-[1.2] text-gray-400/60 hidden lg:block whitespace-pre select-none">
-{`                  o   o
-                   . .
-              .  . | .  .
-           .   .-------.   .
-              .~       ~.
-             /  O     O  \\
-      -- -- (      .      ) -- --
-             \\   \`-'   /
-              ~.       .~
-           .   '-------'   .
-              .  . | .  .
-                   .
-                   |`}
+      {/* Top-right sun with dotted circle rays */}
+      <pre className="absolute top-[10px] right-[40px] hidden lg:block whitespace-pre select-none" style={{ fontFamily: "'Space Mono', 'Courier New', monospace", fontSize: '10px', lineHeight: '1.15', color: 'rgba(180,180,180,0.7)' }}>
+{`              o   o
+               . .
+          .  . | .  .
+        .   .-------.   .
+           .~       ~.
+          /  O     O  \\
+   -- -- (      )      ) -- --
+          \\   \`-'   /
+           ~.       .~
+        .   '-------'   .
+          .  . | .  .
+               .
+               |`}
       </pre>
 
-      {/* Bottom-right dotted clouds */}
-      <pre className="absolute top-[480px] right-[20px] font-mono text-[10px] leading-[1.3] text-gray-400/60 hidden lg:block whitespace-pre select-none">
-{`       {.   .}.
-      {.  {  .}.}.
-     {. . {  .}.}.`}
+      {/* Bottom-right cloud */}
+      <pre className="absolute bottom-[340px] right-[30px] hidden lg:block whitespace-pre select-none" style={{ fontFamily: "'Space Mono', 'Courier New', monospace", fontSize: '11px', lineHeight: '1.1', color: 'rgba(180,180,180,0.7)' }}>
+{`  {.   .}.
+ {.  {  .}.}.
+{. . {  .}.}.`}
       </pre>
 
-      {/* Airplane with dotted banner trail - bottom left area */}
-      <pre className="absolute top-[520px] left-[20px] font-mono text-[9px] leading-[1.3] text-gray-400/60 hidden lg:block whitespace-pre select-none">
-{`                                                .-. \\
-                                     |\\   ____\\_\\_\\__
-|  SEE YOU IN YOUR INBOX  |--------.\\o --------.  )
-+-------------------------+         ------/ /--'
-                                     ---/ /
-                                        '-'`}
+      {/* Airplane with dashed banner - positioned at left near video section */}
+      <pre className="absolute top-[560px] left-[10px] hidden lg:block whitespace-pre select-none" style={{ fontFamily: "'Space Mono', 'Courier New', monospace", fontSize: '9px', lineHeight: '1.2', color: 'rgba(180,180,180,0.7)' }}>
+{`                                                          .-. \\
+                                               |\\  ____\\_\\_\\__
+|   SEE YOU IN YOUR INBOX  |--------.\\o ---------.  )
++---------------------------+        ------/ /--\`
+                                      ----/ /
+                                         '-'`}
       </pre>
+
     </div>
   );
 }
