@@ -113,7 +113,7 @@ function FlyingPlane() {
 
   return (
     <a
-      href="#"
+      href="/openclawagents"
       className="hidden lg:block cursor-pointer"
       style={{
         ...artStyle,
