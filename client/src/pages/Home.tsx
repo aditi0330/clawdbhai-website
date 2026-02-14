@@ -237,7 +237,7 @@ export default function Home() {
             { q: "Can I unsubscribe anytime?", a: "Absolutely. One click at the bottom of any email and you're out. No hard feelings, no guilt trips, no \"are you sure?\" popups. Your inbox, your rules." }
           ].map((item, i) => (
             <AccordionItem key={i} value={`item-${i}`} className="border border-slate-200 rounded-md px-6 transition-colors text-left">
-              <AccordionTrigger className="hover:no-underline py-4 font-medium text-left text-sm" data-testid={`button-faq-${i}`}>
+              <AccordionTrigger className="hover:no-underline py-4 font-medium text-left text-sm font-mono" data-testid={`button-faq-${i}`}>
                 {item.q}
               </AccordionTrigger>
               <AccordionContent className="text-slate-500 pb-4 leading-relaxed text-sm text-left">
