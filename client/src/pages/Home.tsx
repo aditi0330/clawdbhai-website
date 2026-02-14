@@ -1,8 +1,56 @@
+import { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { SubscribeForm } from "@/components/SubscribeForm";
 import { AsciiBackground } from "@/components/AsciiCloud";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Check, X } from "lucide-react";
+
+function ReelPlayer() {
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [playing, setPlaying] = useState(false);
+
+  const handlePlay = () => {
+    const video = videoRef.current;
+    if (video) {
+      video.currentTime = 0;
+      video.play().catch(() => {});
+      video.controls = true;
+      setPlaying(true);
+    }
+  };
+
+  return (
+    <div className="w-[320px] sm:w-[360px] rounded-lg overflow-hidden bg-black border border-slate-200 shadow-2xl shadow-slate-200/50 relative" style={{ aspectRatio: '9/16' }}>
+      <video
+        ref={(el) => {
+          (videoRef as any).current = el;
+          if (el && !el.dataset.initialized) {
+            el.currentTime = 44.78;
+            el.dataset.initialized = 'true';
+          }
+        }}
+        className="w-full h-full object-cover"
+        playsInline
+        preload="metadata"
+        data-testid="video-reel-player"
+        onClick={() => { if (!playing) handlePlay(); }}
+      >
+        <source src="/videos/reel.mp4" type="video/mp4" />
+      </video>
+      {!playing && (
+        <div className="absolute inset-0 flex items-center justify-center z-10">
+          <button
+            className="w-16 h-16 bg-indigo-500 rounded-full flex items-center justify-center shadow-lg hover:scale-105 transition-transform"
+            data-testid="button-play-video"
+            onClick={handlePlay}
+          >
+            <div className="w-0 h-0 border-t-[10px] border-t-transparent border-l-[18px] border-l-white border-b-[10px] border-b-transparent ml-1"></div>
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}
 
 export default function Home() {
   return (
@@ -61,38 +109,7 @@ export default function Home() {
       {/* VIDEO / REEL SECTION */}
       <section className="px-4 sm:px-6 pb-24">
         <div className="flex justify-center">
-          <div className="w-[320px] sm:w-[360px] rounded-lg overflow-hidden bg-black border border-slate-200 shadow-2xl shadow-slate-200/50 relative group" style={{ aspectRatio: '9/16' }}>
-            <video
-              className="w-full h-full object-cover"
-              playsInline
-              preload="metadata"
-              data-testid="video-reel-player"
-              ref={(el) => { if (el && !el.dataset.initialized) { el.currentTime = 44.78; el.dataset.initialized = 'true'; } }}
-              onClick={(e) => {
-                const v = e.currentTarget;
-                if (v.paused) { v.currentTime = 0; v.play().catch(() => {}); v.setAttribute('controls', ''); }
-              }}
-            >
-              <source src="/videos/reel.mp4" type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
-            <div
-              className="absolute inset-0 flex items-center justify-center z-10 pointer-events-none group-[:has(video[controls])]:hidden"
-              data-testid="video-play-overlay"
-            >
-              <button
-                className="w-16 h-16 bg-indigo-500 rounded-full flex items-center justify-center shadow-lg pointer-events-auto hover:scale-105 transition-transform"
-                data-testid="button-play-video"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  const video = (e.currentTarget.closest('.group') as HTMLElement)?.querySelector('video');
-                  if (video) { video.currentTime = 0; video.play().catch(() => {}); video.setAttribute('controls', ''); (e.currentTarget.closest('[data-testid="video-play-overlay"]') as HTMLElement).style.display = 'none'; }
-                }}
-              >
-                <div className="w-0 h-0 border-t-[10px] border-t-transparent border-l-[18px] border-l-white border-b-[10px] border-b-transparent ml-1"></div>
-              </button>
-            </div>
-          </div>
+          <ReelPlayer />
         </div>
       </section>
       {/* COMPARISON SECTION */}
