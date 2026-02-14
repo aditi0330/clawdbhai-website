@@ -214,7 +214,7 @@ export default function Home() {
             <h2 className="font-pixel text-3xl sm:text-4xl md:text-5xl mb-4 text-black">
               Ready to build smarter?
             </h2>
-            <p className="text-slate-500 text-sm mb-10 max-w-lg mx-auto">
+            <p className="text-slate-500 text-sm mb-10 max-w-lg mx-auto font-mono">
               Join hundreds of solopreneurs getting actionable AI workflows every week. Free forever.
             </p>
 
