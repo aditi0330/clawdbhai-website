@@ -47,11 +47,11 @@ export function SubscribeForm({
             placeholder={placeholder}
             data-testid="input-email"
             className="w-full px-4 py-3 outline-none transition-all duration-200 bg-white text-black placeholder:text-gray-400 border border-gray-300 text-sm"
-            style={{ fontFamily: "'Inter', sans-serif", borderRight: 'none' }}
+            style={{ borderRight: 'none' }}
             disabled={isPending}
           />
           {validationError && (
-            <span className="absolute -bottom-5 left-0 text-xs text-red-500" style={{ fontFamily: "'Inter', sans-serif" }}>
+            <span className="absolute -bottom-5 left-0 text-xs text-red-500">
               {validationError}
             </span>
           )}
@@ -62,7 +62,7 @@ export function SubscribeForm({
           disabled={isPending}
           data-testid="button-subscribe"
           className="px-6 py-3 font-bold tracking-[0.15em] flex items-center justify-center gap-2 transition-all duration-200 bg-white text-black border border-gray-300 text-xs uppercase whitespace-nowrap"
-          style={{ fontFamily: "'Space Mono', monospace", boxShadow: 'inset -2px -2px 0px 0px rgb(227,227,227)' }}
+          style={{ boxShadow: 'inset -2px -2px 0px 0px rgb(227,227,227)' }}
         >
           {isPending ? (
             <Loader2 className="w-4 h-4 animate-spin" />
