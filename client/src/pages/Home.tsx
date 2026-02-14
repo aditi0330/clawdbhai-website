@@ -211,7 +211,7 @@ export default function Home() {
           <div className="font-mono text-xs text-slate-400 mb-6 tracking-[0.2em]">[05] // SUBSCRIBE</div>
           <div className="bg-white border border-slate-200 rounded-md px-8 py-16">
             <div className="font-mono text-xs text-slate-400 mb-8 tracking-[0.2em]">&gt; READY_TO_BUILD_SMARTER</div>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-4 text-black tracking-tight">
+            <h2 className="font-pixel text-3xl sm:text-4xl md:text-5xl mb-4 text-black">
               Ready to build smarter?
             </h2>
             <p className="text-slate-500 text-sm mb-10 max-w-lg mx-auto">
