@@ -160,7 +160,7 @@ export default function Home() {
               </div>
               <div className="flex items-baseline gap-4">
                 <span className="font-mono text-[10px] text-slate-400 tracking-[0.15em] uppercase w-16 shrink-0">Subject:</span>
-                <span className="text-slate-900 font-medium">Why I started this newsletter</span>
+                <span className="text-slate-900 font-medium font-mono">Why I started this newsletter</span>
               </div>
             </div>
 
