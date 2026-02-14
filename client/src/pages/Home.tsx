@@ -93,7 +93,7 @@ export default function Home() {
               <div className="inline-flex items-center px-3 py-1 border border-slate-200 rounded-full mb-6">
                 <span className="font-mono text-[10px] tracking-[0.15em] text-slate-400 uppercase">AI Slop</span>
               </div>
-              <ul className="space-y-4">
+              <ul className="space-y-4 font-mono">
                 {[
                   "Written by content farms, not builders",
                   "Broad news that doesn't apply to your work",
