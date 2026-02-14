@@ -189,7 +189,7 @@ export default function Home() {
           <div className="font-mono text-xs text-slate-400 mb-3 tracking-[0.2em]">[04] // BENEFITS</div>
           <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-black mb-12">Designed to earn its place in your inbox</h2>
 
-          <div className="grid sm:grid-cols-2 gap-5">
+          <div className="grid sm:grid-cols-2 gap-5 font-mono">
             {[
               { id: "01", title: "CONTENT", subtitle: "Practical workflows", desc: "Workflows you can actually use this week, so you can spend less time experimenting and more time shipping." },
               { id: "02", title: "SIGNAL", subtitle: "Filtered, not flooded", desc: "I cut through the noise so you don't have to. Only the news, tools, and updates worth your attention." },
