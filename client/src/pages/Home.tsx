@@ -165,7 +165,7 @@ export default function Home() {
             </div>
 
             {/* Email body */}
-            <div className="px-8 py-8 space-y-6 text-[15px] text-slate-500 leading-[1.8]">
+            <div className="px-8 py-8 space-y-6 text-[15px] text-slate-500 leading-[1.8] font-mono">
               <p>We're living through a special time right now. Thanks to AI, you can do <span className="bg-indigo-50 border-b border-indigo-300 px-0.5">more as one person with less time, work, and money,</span> than an entire business could do in the past.</p>
 
               <p>The problem is... AI moves fast. Really fast. New tools every day, constant updates, endless &ldquo;hype&rdquo;.</p>
