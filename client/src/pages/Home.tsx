@@ -6,7 +6,7 @@ import { Check, X } from "lucide-react";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-white text-foreground font-sans">
+    <div className="min-h-screen bg-white text-foreground">
       <AsciiBackground />
 
       {/* HEADER - no border, just clean */}
@@ -84,7 +84,7 @@ export default function Home() {
       {/* COMPARISON SECTION */}
       <section className="bg-slate-50 py-20 px-4 sm:px-6 border-y border-slate-200">
         <div className="max-w-5xl mx-auto">
-          <div className="font-mono text-xs text-slate-400 mb-3 tracking-[0.2em]">[02] // COMPARISON</div>
+          <div className="text-xs text-slate-400 mb-3 tracking-[0.2em]">[02] // COMPARISON</div>
           <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-black mb-10">Most AI newsletters are sh*t</h2>
 
           <div className="grid md:grid-cols-2 gap-8 sm:gap-12">
