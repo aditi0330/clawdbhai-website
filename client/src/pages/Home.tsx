@@ -23,7 +23,11 @@ export default function Home() {
             transition={{ duration: 0.5 }}
           >
             {/* Badge pill */}
-            <div className="inline-flex items-center mb-8 px-4 py-1.5 border border-indigo-300 rounded-full">
+            <div className="inline-flex items-center gap-2 mb-8 px-4 py-1.5 border border-indigo-300 rounded-full">
+              <span className="relative flex h-2 w-2">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-indigo-500"></span>
+              </span>
               <span className="font-pixel text-sm sm:text-base tracking-widest text-indigo-500">AI WITH CLAWDBHAI</span>
             </div>
 
@@ -47,7 +51,7 @@ export default function Home() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
               </span>
-              <span className="text-[11px] text-gray-500 tracking-[0.2em] uppercase" style={{ fontFamily: "'Space Mono', monospace" }}>
+              <span className="font-mono text-[11px] text-gray-500 tracking-[0.2em] uppercase">
                 Actively publishing every Thursday
               </span>
             </div>
