@@ -61,18 +61,37 @@ export default function Home() {
       {/* VIDEO / REEL SECTION */}
       <section className="px-4 sm:px-6 pb-24">
         <div className="flex justify-center">
-          <div className="w-[320px] sm:w-[360px] rounded-lg overflow-hidden bg-black border border-slate-200 shadow-2xl shadow-slate-200/50 relative" style={{ aspectRatio: '9/16' }}>
+          <div className="w-[320px] sm:w-[360px] rounded-lg overflow-hidden bg-black border border-slate-200 shadow-2xl shadow-slate-200/50 relative group" style={{ aspectRatio: '9/16' }}>
             <video
               className="w-full h-full object-cover"
-              controls
               playsInline
               preload="metadata"
               data-testid="video-reel-player"
               poster=""
+              onClick={(e) => {
+                const v = e.currentTarget;
+                if (v.paused) { v.play(); v.setAttribute('controls', ''); }
+              }}
             >
               <source src="" type="video/mp4" />
               Your browser does not support the video tag.
             </video>
+            <div
+              className="absolute inset-0 flex items-center justify-center z-10 pointer-events-none group-[:has(video[controls])]:hidden"
+              data-testid="video-play-overlay"
+            >
+              <button
+                className="w-16 h-16 bg-indigo-500 rounded-full flex items-center justify-center shadow-lg pointer-events-auto hover:scale-105 transition-transform"
+                data-testid="button-play-video"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  const video = (e.currentTarget.closest('.group') as HTMLElement)?.querySelector('video');
+                  if (video) { video.play(); video.setAttribute('controls', ''); (e.currentTarget.closest('[data-testid="video-play-overlay"]') as HTMLElement).style.display = 'none'; }
+                }}
+              >
+                <div className="w-0 h-0 border-t-[10px] border-t-transparent border-l-[18px] border-l-white border-b-[10px] border-b-transparent ml-1"></div>
+              </button>
+            </div>
           </div>
         </div>
       </section>
