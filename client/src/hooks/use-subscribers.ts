@@ -31,7 +31,7 @@ export function useCreateSubscriber() {
       toast({
         title: "Welcome aboard!",
         description: "You've successfully joined clawdbhai. Check your inbox on Thursday.",
-        className: "bg-green-50 border-green-200 text-green-900",
+        className: "bg-indigo-50 border-indigo-200 text-indigo-900",
       });
     },
     onError: (error: Error) => {
