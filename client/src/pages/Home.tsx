@@ -29,7 +29,7 @@ export default function Home() {
               <span className="font-pixel text-sm sm:text-base tracking-widest text-indigo-500">CLAWDBHAI</span>
             </div>
 
-            <h1 className="text-[40px] sm:text-[52px] md:text-[64px] tracking-tight text-black mb-6 leading-[1.08]" style={{ fontFamily: "'Inter', sans-serif", fontWeight: 800 }}>
+            <h1 className="font-pixel text-[40px] sm:text-[52px] md:text-[64px] tracking-tight text-black mb-6 leading-[1.08]">
               The practical AI newsletter
               <br />
               for solopreneurs &amp; builders
