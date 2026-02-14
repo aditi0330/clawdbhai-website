@@ -185,20 +185,20 @@ export default function Home() {
       </section>
       {/* BENEFITS GRID */}
       <section className="bg-white py-20 px-4 sm:px-6 border-t border-slate-100">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-3xl mx-auto text-center">
           <div className="font-mono text-xs text-slate-400 mb-3 tracking-[0.2em]">[04] // BENEFITS</div>
           <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-black mb-12">Designed to earn its place in your inbox</h2>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid sm:grid-cols-2 gap-5">
             {[
-              { id: "01", title: "Content", subtitle: "Practical workflows", desc: "Workflows you can actually use this week, so you can spend less time experimenting and more time shipping." },
-              { id: "02", title: "Signal", subtitle: "Filtered, not flooded", desc: "I cut through the noise so you don't have to. Only the news, tools, and updates worth your attention." },
-              { id: "03", title: "Source", subtitle: "Written by a builder", desc: "I build with AI every day. This is what's actually working, from someone in the trenches." },
-              { id: "04", title: "Time", subtitle: "5 minutes, every Thursday", desc: "That's it. Stay sharp without adding another thing to your plate." }
+              { id: "01", title: "CONTENT", subtitle: "Practical workflows", desc: "Workflows you can actually use this week, so you can spend less time experimenting and more time shipping." },
+              { id: "02", title: "SIGNAL", subtitle: "Filtered, not flooded", desc: "I cut through the noise so you don't have to. Only the news, tools, and updates worth your attention." },
+              { id: "03", title: "SOURCE", subtitle: "Written by a builder", desc: "I build with AI every day. This is what's actually working, from someone in the trenches." },
+              { id: "04", title: "TIME", subtitle: "5 minutes, every Thursday", desc: "That's it. Stay sharp without adding another thing to your plate." }
             ].map((item) => (
-              <div key={item.id}>
-                <div className="font-mono text-xs text-green-600 mb-3">{item.id}<span className="text-slate-300">{item.title}</span></div>
-                <h4 className="font-bold text-base mb-1 text-slate-900">{item.subtitle}</h4>
+              <div key={item.id} className="bg-slate-50 rounded-md p-6 text-left">
+                <div className="font-mono text-xs text-slate-400 mb-3 tracking-[0.15em]">{item.id}  {item.title}</div>
+                <h4 className="font-bold text-base mb-2 text-slate-900">{item.subtitle}</h4>
                 <p className="text-slate-500 text-sm leading-relaxed">{item.desc}</p>
               </div>
             ))}
