@@ -114,7 +114,7 @@ export default function Home() {
               <div className="inline-flex items-center px-3 py-1 border border-indigo-300 rounded-full mb-6">
                 <span className="font-mono text-[10px] tracking-[0.15em] text-indigo-500 uppercase">AI With Clawdbhai</span>
               </div>
-              <ul className="space-y-4">
+              <ul className="space-y-4 font-mono">
                 {[
                   "Written by someone who actually builds with AI",
                   "Workflows you can use this week",
