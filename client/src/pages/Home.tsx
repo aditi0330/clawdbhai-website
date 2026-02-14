@@ -135,40 +135,40 @@ export default function Home() {
       {/* LETTER / TERMINAL SECTION */}
       <section className="py-24 px-4 sm:px-6">
         <div className="max-w-3xl mx-auto">
-          <div className="font-mono text-xs text-slate-400 mb-8 tracking-[0.2em] text-center">[03] // LETTER</div>
+          <div className="font-mono text-xs text-slate-400 mb-8 tracking-[0.2em] text-center">[03] // LETTER <span className="animate-pulse">_</span></div>
 
-          <div className="bg-white rounded-md border border-slate-200 shadow-sm overflow-hidden">
-            {/* Window header with dots and title */}
+          <div className="bg-white rounded-md border border-slate-200 overflow-hidden">
+            {/* Window bar: 3 gray dots + "New Message" */}
             <div className="px-5 py-3 border-b border-slate-100 flex items-center gap-3">
               <div className="flex gap-1.5">
-                <div className="w-2.5 h-2.5 rounded-full bg-slate-300"></div>
-                <div className="w-2.5 h-2.5 rounded-full bg-slate-300"></div>
-                <div className="w-2.5 h-2.5 rounded-full bg-slate-300"></div>
+                <div className="w-2.5 h-2.5 rounded-full border border-slate-300"></div>
+                <div className="w-2.5 h-2.5 rounded-full border border-slate-300"></div>
+                <div className="w-2.5 h-2.5 rounded-full border border-slate-300"></div>
               </div>
-              <span className="font-mono text-xs text-slate-400 tracking-wider uppercase">New Message</span>
+              <span className="font-pixel text-xs text-slate-400 tracking-wider uppercase">New Message</span>
             </div>
 
-            {/* Email meta */}
-            <div className="px-8 pt-5 pb-4 border-b border-slate-100 space-y-1.5 text-sm">
-              <div className="flex gap-3">
-                <span className="font-mono text-xs text-slate-400 tracking-wider uppercase w-20">To:</span>
+            {/* TO / FROM / SUBJECT */}
+            <div className="px-8 pt-5 pb-4 border-b border-slate-100 space-y-2 text-sm">
+              <div className="flex items-baseline gap-4">
+                <span className="font-mono text-[10px] text-slate-400 tracking-[0.15em] uppercase w-16 shrink-0">To:</span>
                 <span className="text-slate-900">You</span>
               </div>
-              <div className="flex gap-3">
-                <span className="font-mono text-xs text-slate-400 tracking-wider uppercase w-20">From:</span>
+              <div className="flex items-baseline gap-4">
+                <span className="font-mono text-[10px] text-slate-400 tracking-[0.15em] uppercase w-16 shrink-0">From:</span>
                 <span className="text-slate-900 font-medium">clawdbhai</span>
               </div>
-              <div className="flex gap-3">
-                <span className="font-mono text-xs text-slate-400 tracking-wider uppercase w-20">Subject:</span>
+              <div className="flex items-baseline gap-4">
+                <span className="font-mono text-[10px] text-slate-400 tracking-[0.15em] uppercase w-16 shrink-0">Subject:</span>
                 <span className="text-slate-900 font-medium">Why I started this newsletter</span>
               </div>
             </div>
 
             {/* Email body */}
-            <div className="px-8 py-8 space-y-6 text-sm text-slate-500 leading-relaxed">
-              <p>We're living through a special time right now. Thanks to AI, you can do <span className="underline decoration-indigo-300 underline-offset-2">more as one person with less time, work, and money,</span> than an entire business could do in the past.</p>
+            <div className="px-8 py-8 space-y-6 text-[15px] text-slate-500 leading-[1.8]">
+              <p>We're living through a special time right now. Thanks to AI, you can do <span className="underline decoration-indigo-300 decoration-1 underline-offset-4">more as one person with less time, work, and money,</span> than an entire business could do in the past.</p>
 
-              <p>The problem is... AI moves fast. Really fast. New tools every day, constant updates, endless &quot;hype&quot;.</p>
+              <p>The problem is... AI moves fast. Really fast. New tools every day, constant updates, endless &ldquo;hype&rdquo;.</p>
 
               <p>You don't have time to live on X, read every OpenAI release, or watch hours of YouTube just to keep up.</p>
 
@@ -176,9 +176,9 @@ export default function Home() {
 
               <p>That means the world to me. I don't take that lightly.</p>
 
-              <p>Every Thursday, you'll get one email from me with everything you need to stay up to date and <span className="underline decoration-indigo-300 underline-offset-2">actually use AI to grow your business</span>.</p>
+              <p>Every Thursday, you'll get one email from me with everything you need to stay up to date and <span className="underline decoration-indigo-300 decoration-1 underline-offset-4">actually use AI to grow your business</span>.</p>
 
-              <p className="text-slate-900 italic">- clawdbhai</p>
+              <p className="text-slate-900 italic mt-8">- clawdbhai</p>
             </div>
           </div>
         </div>
