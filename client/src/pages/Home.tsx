@@ -248,18 +248,35 @@ export default function Home() {
         </Accordion>
       </section>
       {/* FOOTER */}
-      <footer className="py-12 border-t border-slate-100 px-6">
-        <div className="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
-          <span className="font-pixel text-lg tracking-wider text-indigo-500 opacity-60">CLAWDBHAI</span>
+      <footer className="py-16 border-t border-slate-100 px-6 bg-slate-50">
+        <div className="max-w-3xl mx-auto">
+          <div className="flex flex-col md:flex-row justify-between items-start gap-8">
+            <div>
+              <span className="font-pixel text-2xl tracking-wider text-indigo-500 block mb-6">CLAWDBHAI</span>
+              <div className="font-mono text-[10px] text-slate-400 tracking-[0.15em] uppercase leading-relaxed">
+                <p>&copy; {new Date().getFullYear()} clawdbhai. All rights reserved.</p>
+                <p>Vibe coded by yours truly with <span className="text-slate-900 font-bold">Claude Code</span></p>
+              </div>
+            </div>
 
-          <div className="flex gap-6 text-xs text-slate-400 font-mono tracking-wider uppercase">
-            <a href="#" className="hover:text-black transition-colors" data-testid="link-twitter">Twitter</a>
-            <a href="#" className="hover:text-black transition-colors" data-testid="link-linkedin">LinkedIn</a>
-            <a href="#" className="hover:text-black transition-colors" data-testid="link-rss">RSS</a>
-          </div>
-
-          <div className="text-xs text-slate-400">
-            &copy; {new Date().getFullYear()} clawdbhai. All rights reserved.
+            <div className="flex flex-col items-end gap-4">
+              <div className="flex gap-2">
+                <a href="#" className="w-8 h-8 border border-slate-200 rounded-md flex items-center justify-center text-slate-400 hover:text-black transition-colors" data-testid="link-twitter">
+                  <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                </a>
+                <a href="#" className="w-8 h-8 border border-slate-200 rounded-md flex items-center justify-center text-slate-400 hover:text-black transition-colors" data-testid="link-instagram">
+                  <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+                </a>
+                <a href="#" className="w-8 h-8 border border-slate-200 rounded-md flex items-center justify-center text-slate-400 hover:text-black transition-colors" data-testid="link-threads">
+                  <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.59 12c.025 3.086.718 5.496 2.057 7.164 1.432 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.96-.065-1.187.408-2.26 1.33-3.017.88-.724 2.104-1.126 3.449-1.13h.202c1.06.034 2.016.28 2.849.734.159-.468.272-.989.332-1.567h-2.255V8.59h4.455c.005.078.005.156.005.234 0 .95-.154 1.812-.458 2.572.94.758 1.634 1.71 2.048 2.847.593 1.626.676 4.27-1.44 6.39-1.81 1.815-4.07 2.636-7.313 2.658zm-.886-6.428c-.863.048-1.542.312-2.018.786-.382.38-.574.826-.544 1.257.045.642.482 1.442 1.96 1.4.956-.053 1.705-.413 2.285-1.135.476-.593.82-1.39 1.026-2.368-.712-.328-1.535-.504-2.458-.504-.084 0-.168.002-.25.006z"/></svg>
+                </a>
+              </div>
+              <div className="font-mono text-[10px] text-slate-400 tracking-[0.15em] uppercase text-right leading-loose">
+                <a href="#" className="hover:text-black transition-colors block" data-testid="link-archive">Post Archive</a>
+                <a href="#" className="hover:text-black transition-colors block" data-testid="link-manifesto">Manifesto</a>
+                <a href="#" className="hover:text-black transition-colors block" data-testid="link-contact">Contact</a>
+              </div>
+            </div>
           </div>
         </div>
       </footer>
