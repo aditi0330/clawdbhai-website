@@ -67,7 +67,7 @@ export default function Home() {
               playsInline
               preload="metadata"
               data-testid="video-reel-player"
-              poster=""
+              ref={(el) => { if (el) el.currentTime = 43; }}
               onClick={(e) => {
                 const v = e.currentTarget;
                 if (v.paused) { v.play(); v.setAttribute('controls', ''); }
