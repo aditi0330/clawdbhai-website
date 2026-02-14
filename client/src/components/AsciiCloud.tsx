@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const artStyle: React.CSSProperties = {
   fontFamily: "'Space Mono', 'Courier New', Courier, monospace",
@@ -67,21 +67,40 @@ const plane = `                                          _
 
 function FlyingPlane() {
   const [position, setPosition] = useState(-500);
+  const [hovered, setHovered] = useState(false);
+  const hoveredRef = useRef(false);
+
+  useEffect(() => {
+    hoveredRef.current = hovered;
+  }, [hovered]);
 
   useEffect(() => {
     let animationFrame: number;
     let start: number | null = null;
+    let pausedAt: number | null = null;
+    let totalPaused = 0;
     const duration = 20000;
     const startX = -500;
 
     const animate = (timestamp: number) => {
       if (!start) start = timestamp;
-      const elapsed = (timestamp - start) % duration;
+
+      if (hoveredRef.current) {
+        if (!pausedAt) pausedAt = timestamp;
+        animationFrame = requestAnimationFrame(animate);
+        return;
+      }
+
+      if (pausedAt) {
+        totalPaused += timestamp - pausedAt;
+        pausedAt = null;
+      }
+
+      const elapsed = (timestamp - start - totalPaused) % duration;
       const progress = elapsed / duration;
 
       const screenWidth = window.innerWidth + 600;
       const x = startX + progress * screenWidth;
-      const y = Math.sin(progress * Math.PI * 2) * 15;
 
       setPosition(x);
 
@@ -107,6 +126,8 @@ function FlyingPlane() {
         textDecoration: 'none',
       }}
       data-testid="link-plane-banner"
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
       dangerouslySetInnerHTML={{ __html: plane }}
     />
   );
