@@ -156,7 +156,7 @@ export default function Home() {
               </div>
               <div className="flex items-baseline gap-4">
                 <span className="font-mono text-[10px] text-slate-400 tracking-[0.15em] uppercase w-16 shrink-0">From:</span>
-                <span className="text-slate-900 font-medium">clawdbhai</span>
+                <span className="text-slate-900 font-medium font-mono">clawdbhai</span>
               </div>
               <div className="flex items-baseline gap-4">
                 <span className="font-mono text-[10px] text-slate-400 tracking-[0.15em] uppercase w-16 shrink-0">Subject:</span>
