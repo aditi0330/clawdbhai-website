@@ -207,17 +207,20 @@ export default function Home() {
       </section>
       {/* SUBSCRIBE BOTTOM */}
       <section className="py-24 px-4 sm:px-6 bg-slate-50 border-y border-slate-200">
-        <div className="max-w-4xl mx-auto text-center">
-          <div className="font-mono text-xs text-green-600 mb-6 tracking-[0.2em]">&gt; READY_TO_BUILD_SMARTER</div>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-4 text-black tracking-tight">
-            Ready to build smarter?
-          </h2>
-          <p className="text-slate-500 text-sm mb-10 max-w-lg mx-auto">
-            Join hundreds of solopreneurs getting actionable AI workflows every week. Free forever.
-          </p>
+        <div className="max-w-3xl mx-auto text-center">
+          <div className="font-mono text-xs text-slate-400 mb-6 tracking-[0.2em]">[05] // SUBSCRIBE</div>
+          <div className="bg-white border border-slate-200 rounded-md px-8 py-16">
+            <div className="font-mono text-xs text-slate-400 mb-8 tracking-[0.2em]">&gt; READY_TO_BUILD_SMARTER</div>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-4 text-black tracking-tight">
+              Ready to build smarter?
+            </h2>
+            <p className="text-slate-500 text-sm mb-10 max-w-lg mx-auto">
+              Join hundreds of solopreneurs getting actionable AI workflows every week. Free forever.
+            </p>
 
-          <div className="max-w-md mx-auto">
-            <SubscribeForm variant="card" buttonText="Join Free" />
+            <div className="max-w-md mx-auto">
+              <SubscribeForm variant="card" buttonText="Join Free" />
+            </div>
           </div>
         </div>
       </section>
