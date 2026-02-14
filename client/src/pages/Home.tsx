@@ -58,26 +58,21 @@ export default function Home() {
           </motion.div>
         </div>
       </section>
-      {/* VIDEO / THUMBNAIL SECTION */}
+      {/* VIDEO / REEL SECTION */}
       <section className="px-4 sm:px-6 pb-24">
-        <div className="max-w-4xl mx-auto">
-          <div className="aspect-video w-full rounded-lg overflow-hidden bg-slate-100 border border-slate-200 shadow-2xl shadow-slate-200/50 relative group">
-            <div className="absolute inset-0 flex items-center justify-center bg-black/5 group-hover:bg-black/10 transition-colors z-10">
-              <a
-                href="https://fast.wistia.com/embed/medias/wmo1p6rddg/swatch"
-                target="_blank"
-                rel="noreferrer"
-                data-testid="link-video-play"
-                className="w-20 h-20 bg-indigo-500 rounded-full flex items-center justify-center shadow-lg hover:scale-105 transition-transform"
-              >
-                <div className="w-0 h-0 border-t-[10px] border-t-transparent border-l-[18px] border-l-white border-b-[10px] border-b-transparent ml-1"></div>
-              </a>
-            </div>
-            <img
-              src="https://embed-ssl.wistia.com/deliveries/9ef47aff224ed235044e0892ffc3447aab2809ca.webp?image_crop_resized=3840x2160"
-              alt="Introduction to clawdbhai"
+        <div className="flex justify-center">
+          <div className="w-[320px] sm:w-[360px] rounded-lg overflow-hidden bg-black border border-slate-200 shadow-2xl shadow-slate-200/50 relative" style={{ aspectRatio: '9/16' }}>
+            <video
               className="w-full h-full object-cover"
-            />
+              controls
+              playsInline
+              preload="metadata"
+              data-testid="video-reel-player"
+              poster=""
+            >
+              <source src="" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
           </div>
         </div>
       </section>
