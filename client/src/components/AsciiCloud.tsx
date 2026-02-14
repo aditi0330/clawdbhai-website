@@ -1,47 +1,72 @@
-import { motion } from "framer-motion";
-
-export function AsciiCloud() {
-  const cloudArt = `
-           _  _
-          ( \/ )
-   .---.   \  /   .-"-.
-  /   6_6   \/   / 4 4 \
-  \_  (__\       \_ v _/
-  //   \\        //   \\
- ((     ))      ((     ))
-  =======""      =======
-  `;
-
-  return (
-    <div className="absolute top-20 right-[10%] opacity-5 text-[10px] sm:text-xs font-mono whitespace-pre pointer-events-none select-none hidden lg:block text-black">
-      <motion.div
-        initial={{ y: 0 }}
-        animate={{ y: [0, -10, 0] }}
-        transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-      >
-        {cloudArt}
-      </motion.div>
-    </div>
-  );
-}
-
 export function AsciiBackground() {
   return (
     <div className="absolute inset-0 overflow-hidden pointer-events-none z-[-1]">
-      <AsciiCloud />
-      <div className="absolute top-[40%] left-[5%] opacity-[0.03] rotate-12 hidden md:block">
-        <pre className="font-mono text-xs">
-{`
-    .--.
-   |o_o |
-   |:_/ |
-  //   \\ 
- (|     |)
-/'\_   _/
-\___)=(___/
-`}
-        </pre>
-      </div>
+      {/* Top-left cloud cluster */}
+      <pre className="absolute top-6 left-6 font-mono text-[11px] leading-tight text-gray-300 hidden lg:block whitespace-pre select-none">
+{`    _   _
+  (\` )_
+ ( ) \`)
+(_ (_. _) _)
+
+     _
+   ( )
+ ( \` ) . )
+(_, _( ,_)_)
+
+  _ .
+ ( _ )_
+(_ _(_ ,)`}
+      </pre>
+
+      {/* Mid-left cloud */}
+      <pre className="absolute top-[28%] left-[6%] font-mono text-[11px] leading-tight text-gray-300 hidden lg:block whitespace-pre select-none">
+{`  _   _
+(\` )_
+( ) \`)
+
+   _
+ ( )
+( \` ) . )`}
+      </pre>
+
+      {/* Top-right sun face */}
+      <pre className="absolute top-4 right-[4%] font-mono text-[11px] leading-tight text-gray-300 hidden lg:block whitespace-pre select-none">
+{`              o   o
+               \` . '
+            \`. | .'
+          \`.  .---.  .'
+           .~     ~.
+          /  O   O  \\
+   -- --  (    )    )  -- --
+          \\  \`-'  /
+           ~.   .~
+         .'  ~---~  \`.
+       .'     |      \`.
+              |
+              |`}
+      </pre>
+
+      {/* Bottom-right cloud */}
+      <pre className="absolute top-[55%] right-[3%] font-mono text-[11px] leading-tight text-gray-300 hidden lg:block whitespace-pre select-none">
+{`    _   _
+  (\` )_
+ ( ) \`)
+(_ (_. _) _)
+
+  _
+( )
+( \` ) . )`}
+      </pre>
+
+      {/* Airplane with banner - bottom left */}
+      <pre className="absolute top-[62%] left-[2%] font-mono text-[10px] leading-tight text-gray-300 hidden lg:block whitespace-pre select-none">
+{`                                           _-\\
+                                          +---|\\____\\_\\__
+|   SEE YOU IN YOUR INBOX   |=====-=\\c\`""""""" "\`)
++---------------------------+         ~~~~~/ /~~\`
+                                       -==/ /
+                                          '-'`}
+      </pre>
     </div>
   );
 }
