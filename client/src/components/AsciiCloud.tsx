@@ -119,7 +119,7 @@ function FlyingPlane() {
         ...artStyle,
         top: 520,
         left: 0,
-        fontSize: '11px',
+        fontSize: '22px',
         transform: `translateX(${position}px) translateY(${Math.sin(position / 200) * 8}px)`,
         willChange: 'transform',
         pointerEvents: 'auto',
