@@ -60,7 +60,7 @@ const cloud5 = `  _
 const plane = `                                          _
                                         -=\\\`\\
 +---------------------------+      |\\ ____\\_\\__
-|   SEE YOU IN YOUR INBOX   |=====-=\\c\`&quot;&quot;&quot;&quot;&quot;&quot;&quot; &quot;\`)
+|     STEAL MY AGENT        |=====-=\\c\`&quot;&quot;&quot;&quot;&quot;&quot;&quot; &quot;\`)
 +---------------------------+        \`~~~~~/ /~~\`
                                       -==/ /
                                         &#39;-&#39;`;
