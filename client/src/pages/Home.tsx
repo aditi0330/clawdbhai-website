@@ -29,13 +29,13 @@ export default function Home() {
               <span className="font-pixel text-sm sm:text-base tracking-widest text-indigo-500">CLAWDBHAI</span>
             </div>
 
-            <h1 className="text-[40px] sm:text-[52px] md:text-[64px] font-extrabold tracking-tight text-black mb-6 leading-[1.08]" style={{ fontFamily: "'Inter', sans-serif" }}>
+            <h1 className="text-[40px] sm:text-[52px] md:text-[64px] tracking-tight text-black mb-6 leading-[1.08]" style={{ fontFamily: "'Inter', sans-serif", fontWeight: 800 }}>
               The practical AI newsletter
               <br />
-              for solopreneurs & builders
+              for solopreneurs &amp; builders
             </h1>
 
-            <p className="text-base sm:text-lg text-gray-500 mb-10 max-w-xl mx-auto leading-relaxed" style={{ fontFamily: "'Inter', sans-serif" }}>
+            <p className="text-base sm:text-lg text-gray-500 mb-10 max-w-xl mx-auto leading-relaxed" style={{ fontFamily: "'Inter', sans-serif", fontWeight: 400 }}>
               Weekly workflows, playbooks, and tools that help you build
               faster, stay lean, and turn AI into real business leverage.
             </p>
@@ -44,12 +44,12 @@ export default function Home() {
               <SubscribeForm variant="card" />
             </div>
 
-            <div className="flex items-center justify-center gap-2 mt-6">
+            <div className="flex items-center justify-center gap-2 mt-5">
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
               </span>
-              <span className="font-mono text-[11px] font-medium text-gray-500 tracking-[0.2em] uppercase">
+              <span className="text-[11px] text-gray-500 tracking-[0.2em] uppercase" style={{ fontFamily: "'Space Mono', monospace" }}>
                 Actively publishing every Thursday
               </span>
             </div>
