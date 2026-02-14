@@ -91,7 +91,7 @@ export default function Home() {
             {/* AI Slop card */}
             <div className="border border-slate-200 rounded-md p-6">
               <div className="inline-flex items-center px-3 py-1 border border-slate-200 rounded-full mb-6">
-                <span className="font-pixel text-xs tracking-widest text-slate-400">AI SLOP</span>
+                <span className="font-mono text-[10px] tracking-[0.15em] text-slate-400 uppercase">AI Slop</span>
               </div>
               <ul className="space-y-4">
                 {[
@@ -112,7 +112,7 @@ export default function Home() {
             {/* clawdbhai card */}
             <div className="border border-slate-200 rounded-md p-6">
               <div className="inline-flex items-center px-3 py-1 border border-indigo-300 rounded-full mb-6">
-                <span className="font-pixel text-xs tracking-widest text-indigo-500">AI WITH CLAWDBHAI</span>
+                <span className="font-mono text-[10px] tracking-[0.15em] text-indigo-500 uppercase">AI With Clawdbhai</span>
               </div>
               <ul className="space-y-4">
                 {[
