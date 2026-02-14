@@ -93,8 +93,9 @@ function FlyingPlane() {
   }, []);
 
   return (
-    <div
-      className="hidden lg:block"
+    <a
+      href="#"
+      className="hidden lg:block cursor-pointer"
       style={{
         ...artStyle,
         top: 520,
@@ -102,7 +103,10 @@ function FlyingPlane() {
         fontSize: '11px',
         transform: `translateX(${position}px) translateY(${Math.sin(position / 200) * 8}px)`,
         willChange: 'transform',
+        pointerEvents: 'auto',
+        textDecoration: 'none',
       }}
+      data-testid="link-plane-banner"
       dangerouslySetInnerHTML={{ __html: plane }}
     />
   );
