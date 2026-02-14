@@ -227,7 +227,7 @@ export default function Home() {
       {/* FAQ */}
       <section className="py-24 px-4 sm:px-6 max-w-3xl mx-auto text-center">
         <div className="font-mono text-xs text-slate-400 mb-3 tracking-[0.2em]">[06] // FAQ</div>
-        <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-black mb-10">Frequently asked questions</h2>
+        <h2 className="font-pixel text-3xl sm:text-4xl text-black mb-10">Frequently asked questions</h2>
 
         <Accordion type="single" collapsible className="w-full space-y-3">
           {[
