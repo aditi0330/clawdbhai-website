@@ -29,8 +29,8 @@ export function useCreateSubscriber() {
     },
     onSuccess: () => {
       toast({
-        title: "Welcome aboard! 🚀",
-        description: "You've successfully joined the list. Check your inbox specifically on Thursday.",
+        title: "Welcome aboard!",
+        description: "You've successfully joined clawdbhai. Check your inbox on Thursday.",
         className: "bg-green-50 border-green-200 text-green-900",
       });
     },
