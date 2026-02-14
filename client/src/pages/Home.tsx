@@ -1,4 +1,3 @@
-import { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { SubscribeForm } from "@/components/SubscribeForm";
 import { AsciiBackground } from "@/components/AsciiCloud";
@@ -6,48 +5,17 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { Check, X } from "lucide-react";
 
 function ReelPlayer() {
-  const videoRef = useRef<HTMLVideoElement>(null);
-  const [playing, setPlaying] = useState(false);
-
-  const handlePlay = () => {
-    const video = videoRef.current;
-    if (video) {
-      video.currentTime = 0;
-      video.play().catch(() => {});
-      video.controls = true;
-      setPlaying(true);
-    }
-  };
-
   return (
-    <div className="w-[320px] sm:w-[360px] rounded-lg overflow-hidden bg-black border border-slate-200 shadow-2xl shadow-slate-200/50 relative" style={{ aspectRatio: '9/16' }}>
-      <video
-        ref={(el) => {
-          (videoRef as any).current = el;
-          if (el && !el.dataset.initialized) {
-            el.currentTime = 44.78;
-            el.dataset.initialized = 'true';
-          }
-        }}
-        className="w-full h-full object-cover"
-        playsInline
-        preload="metadata"
+    <div className="w-[320px] sm:w-[360px] rounded-lg overflow-hidden border border-slate-200 shadow-2xl shadow-slate-200/50" style={{ aspectRatio: '9/16' }}>
+      <iframe
+        className="w-full h-full"
+        src="https://www.youtube.com/embed/VaK1RxJfriA"
+        title="clawdbhai video"
+        frameBorder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowFullScreen
         data-testid="video-reel-player"
-        onClick={() => { if (!playing) handlePlay(); }}
-      >
-        <source src="/videos/reel.mp4" type="video/mp4" />
-      </video>
-      {!playing && (
-        <div className="absolute inset-0 flex items-center justify-center z-10">
-          <button
-            className="w-16 h-16 bg-indigo-500 rounded-full flex items-center justify-center shadow-lg hover:scale-105 transition-transform"
-            data-testid="button-play-video"
-            onClick={handlePlay}
-          >
-            <div className="w-0 h-0 border-t-[10px] border-t-transparent border-l-[18px] border-l-white border-b-[10px] border-b-transparent ml-1"></div>
-          </button>
-        </div>
-      )}
+      />
     </div>
   );
 }
