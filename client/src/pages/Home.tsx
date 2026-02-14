@@ -8,14 +8,12 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-white text-foreground font-sans">
       <AsciiBackground />
-
       {/* HEADER - no border, just clean */}
       <header className="w-full py-6 sm:py-8 px-4 sm:px-6 sticky top-0 bg-white/80 backdrop-blur-md z-50">
         <div className="max-w-4xl mx-auto flex justify-center">
           <span className="font-pixel text-2xl sm:text-3xl tracking-wider text-indigo-500">CLAWDBHAI</span>
         </div>
       </header>
-
       {/* HERO SECTION */}
       <section className="relative pt-12 pb-16 sm:pt-20 sm:pb-28 px-4 sm:px-6">
         <div className="max-w-3xl mx-auto text-center relative z-10">
@@ -26,7 +24,7 @@ export default function Home() {
           >
             {/* Badge pill */}
             <div className="inline-flex items-center mb-8 px-4 py-1.5 border border-indigo-300 rounded-full">
-              <span className="font-pixel text-sm sm:text-base tracking-widest text-indigo-500">CLAWDBHAI</span>
+              <span className="font-pixel text-sm sm:text-base tracking-widest text-indigo-500">AI WITH CLAWDBHAI</span>
             </div>
 
             <h1 className="font-pixel text-[40px] sm:text-[52px] md:text-[64px] tracking-tight text-black mb-6 leading-[1.08]">
@@ -56,7 +54,6 @@ export default function Home() {
           </motion.div>
         </div>
       </section>
-
       {/* VIDEO / THUMBNAIL SECTION */}
       <section className="px-4 sm:px-6 pb-24">
         <div className="max-w-4xl mx-auto">
@@ -80,7 +77,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* COMPARISON SECTION */}
       <section className="bg-slate-50 py-20 px-4 sm:px-6 border-y border-slate-200">
         <div className="max-w-5xl mx-auto">
@@ -128,7 +124,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* LETTER / TERMINAL SECTION */}
       <section className="py-24 px-4 sm:px-6">
         <div className="max-w-3xl mx-auto">
@@ -171,7 +166,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* BENEFITS GRID */}
       <section className="bg-white py-20 px-4 sm:px-6 border-t border-slate-100">
         <div className="max-w-5xl mx-auto">
@@ -194,7 +188,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* SUBSCRIBE BOTTOM */}
       <section className="py-24 px-4 sm:px-6 bg-slate-50 border-y border-slate-200">
         <div className="max-w-4xl mx-auto text-center">
@@ -211,7 +204,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* FAQ */}
       <section className="py-24 px-4 sm:px-6 max-w-2xl mx-auto">
         <div className="font-mono text-xs text-slate-400 mb-3 tracking-[0.2em]">[06] // FAQ</div>
@@ -235,7 +227,6 @@ export default function Home() {
           ))}
         </Accordion>
       </section>
-
       {/* FOOTER */}
       <footer className="py-12 border-t border-slate-100 px-6">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
