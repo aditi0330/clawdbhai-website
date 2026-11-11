@@ -1,0 +1,98 @@
+User-agent: *
+Allow: /
+Allow: /landing
+Allow: /blog
+Allow: /blog/
+Allow: /agent-marketplace
+Allow: /agent-marketplace/
+Allow: /openclawagents
+Disallow: /my-workspace
+Disallow: /dashboard
+Disallow: /my-agents
+Disallow: /agent-builder
+Disallow: /creator/
+Disallow: /admin/
+Disallow: /settings
+Disallow: /teams/
+Disallow: /api/
+Disallow: /p/
+Disallow: /login
+
+# Google
+User-agent: Googlebot
+Allow: /
+Disallow: /my-workspace
+Disallow: /dashboard
+Disallow: /my-agents
+Disallow: /agent-builder
+Disallow: /creator/
+Disallow: /admin/
+Disallow: /settings
+Disallow: /teams/
+Disallow: /api/
+Disallow: /p/
+
+# OpenAI — search/discovery (allow fully)
+User-agent: OAI-SearchBot
+Allow: /
+
+# OpenAI — training crawler (allow public content only)
+User-agent: GPTBot
+Allow: /
+Allow: /landing
+Allow: /blog
+Allow: /blog/
+Allow: /agent-marketplace
+Allow: /openclawagents
+Disallow: /my-workspace
+Disallow: /dashboard
+Disallow: /my-agents
+Disallow: /agent-builder
+Disallow: /creator/
+Disallow: /admin/
+Disallow: /settings
+Disallow: /teams/
+Disallow: /api/
+Disallow: /p/
+Disallow: /login
+
+# Anthropic — search/discovery (allow fully)
+User-agent: Claude-SearchBot
+Allow: /
+
+# Anthropic — training crawler (allow public content only)
+User-agent: ClaudeBot
+Allow: /
+Allow: /landing
+Allow: /blog
+Allow: /blog/
+Allow: /agent-marketplace
+Allow: /openclawagents
+Disallow: /my-workspace
+Disallow: /dashboard
+Disallow: /my-agents
+Disallow: /agent-builder
+Disallow: /creator/
+Disallow: /admin/
+Disallow: /settings
+Disallow: /teams/
+Disallow: /api/
+Disallow: /p/
+Disallow: /login
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+Disallow: /my-workspace
+Disallow: /dashboard
+Disallow: /my-agents
+Disallow: /agent-builder
+Disallow: /creator/
+Disallow: /admin/
+Disallow: /settings
+Disallow: /teams/
+Disallow: /api/
+Disallow: /p/
+Disallow: /login
+
+Sitemap: https://clawdbhai.com/sitemap.xml

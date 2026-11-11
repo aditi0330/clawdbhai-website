@@ -32,8 +32,8 @@ const AccordionTrigger = React.forwardRef<
       {...props}
     >
       {children}
-      <span className="text-slate-400 font-mono text-xs shrink-0 faq-indicator-plus">[+]</span>
-      <span className="text-slate-400 font-mono text-xs shrink-0 faq-indicator-minus hidden">[−]</span>
+      <span className="text-slate-500 font-mono text-xs shrink-0 faq-indicator-plus">[+]</span>
+      <span className="text-slate-500 font-mono text-xs shrink-0 faq-indicator-minus hidden">[−]</span>
     </AccordionPrimitive.Trigger>
   </AccordionPrimitive.Header>
 ))

@@ -1,0 +1,45 @@
+# Clawdbhai
+
+> Clawdbhai is an AI agent platform where you can build, hire, and deploy autonomous AI agents for real work. It combines an agent marketplace with a self-hosted runtime (OpenClaw) so individuals and teams can create agents that run on schedules, respond to triggers, and integrate with the tools they already use.
+
+## Site Sections
+
+### Blog — 100 practical AI agent articles
+The blog at /blog covers AI agents from first principles through production deployment. Articles are organized into six categories:
+- **Guide**: Step-by-step tutorials for building, deploying, and operating AI agents
+- **Strategy**: Business strategy for adopting and monetizing AI agents
+- **Product**: Platform features, marketplace mechanics, agent design patterns
+- **Workflow**: Automation use cases, scheduling, multi-step workflows
+- **Infra**: Self-hosting, security, container isolation, model routing, performance
+- **Security**: Threat models, sandboxing, governance, access control
+
+Start at /blog for the full index.
+
+### Agent Marketplace — /agent-marketplace
+Browse and hire specialized AI agents. Each agent listing includes capabilities, pricing, and usage examples. Teams can publish agents to the marketplace or deploy privately.
+
+### OpenClaw Platform — /openclawagents and /what-is-openclaw
+OpenClaw is the open-source agent runtime that powers Clawdbhai. It handles agent scheduling, tool execution, memory, model routing, and multi-agent orchestration. Can be self-hosted.
+
+### Getting Started — /landing
+Overview of the platform: what Clawdbhai does, who it's for (developers, operators, agencies, enterprises), and how to get started free.
+
+## Key Pages
+
+- /landing — Platform overview and signup
+- /blog — Full article index (100 articles, filterable by category)
+- /agent-marketplace — Browse and hire agents
+- /openclawagents — OpenClaw platform details
+- /blog/what-is-an-ai-agent — Definition and taxonomy
+- /blog/how-to-build-ai-agents-guide — Developer getting-started guide
+- /blog/ai-agent-marketplace-buyers-guide — How to evaluate and hire agents
+- /blog/getting-started-with-clawdbhai — Platform onboarding guide
+- /blog/what-is-openclaw — OpenClaw architecture explained
+
+## Content Ownership
+
+All blog articles are original editorial content written by the Clawdbhai Team. The site is updated regularly; the blog was expanded to 100 articles in early 2026.
+
+## About
+
+Clawdbhai is built by the team at openclaw.ai. The platform is vibe-coded with Claude Code.

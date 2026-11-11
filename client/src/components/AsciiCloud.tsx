@@ -65,7 +65,7 @@ const plane = `                                          _
                                       -==/ /
                                         &#39;-&#39;`;
 
-function FlyingPlane() {
+function FlyingPlane({ top = 520 }: { top?: number }) {
   const [position, setPosition] = useState(-500);
   const [hovered, setHovered] = useState(false);
   const hoveredRef = useRef(false);
@@ -117,7 +117,7 @@ function FlyingPlane() {
       className="hidden lg:block cursor-pointer"
       style={{
         ...artStyle,
-        top: 520,
+        top,
         left: 0,
         fontSize: '22px',
         transform: `translateX(${position}px) translateY(${Math.sin(position / 200) * 8}px)`,
@@ -133,7 +133,7 @@ function FlyingPlane() {
   );
 }
 
-export function AsciiBackground() {
+export function AsciiBackground({ noPlane = false, planeTop }: { noPlane?: boolean; planeTop?: number }) {
   return (
     <div className="absolute inset-0 overflow-hidden pointer-events-none" style={{ zIndex: 1 }}>
       {/* Cloud 1 - top left */}
@@ -158,7 +158,7 @@ export function AsciiBackground() {
       <Art html={cloud1} className="hidden lg:block" style={{ top: 540, right: 30 }} />
 
       {/* Airplane flying across screen */}
-      <FlyingPlane />
+      {!noPlane && <FlyingPlane top={planeTop} />}
     </div>
   );
 }

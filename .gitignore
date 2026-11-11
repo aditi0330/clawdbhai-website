@@ -4,3 +4,10 @@ dist
 server/public
 vite.config.ts.*
 *.tar.gz
+# secrets / local state
+.env
+.env.*
+!.env.example
+ecosystem.config.cjs
+.local/
+__pycache__/

@@ -8,13 +8,17 @@ interface SubscribeFormProps {
   buttonText?: string;
   placeholder?: string;
   variant?: "minimal" | "card";
+  source?: string;       // page/campaign tag stored with the email
+  onSuccess?: () => void; // called after successful submission (e.g. redirect)
 }
 
 export function SubscribeForm({
   className = "",
   buttonText = "JOIN FREE",
   placeholder = "Enter your email",
-  variant = "minimal"
+  variant = "minimal",
+  source,
+  onSuccess,
 }: SubscribeFormProps) {
   const [email, setEmail] = useState("");
   const [validationError, setValidationError] = useState<string | null>(null);
@@ -31,8 +35,11 @@ export function SubscribeForm({
       return;
     }
 
-    mutate({ email }, {
-      onSuccess: () => setEmail("")
+    mutate({ email, ...(source ? { source } : {}) }, {
+      onSuccess: () => {
+        setEmail("");
+        onSuccess?.();
+      },
     });
   };
 
